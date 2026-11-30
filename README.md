@@ -1,6 +1,6 @@
-# PeakCast Weather — legal pages
+# PeakCast — legal pages
 
-Privacy Policy and Terms of Use for the PeakCast Weather app (iOS and Android), published with GitHub Pages:
+Privacy Policy and Terms of Use for the PeakCast app (iOS and Android), published with GitHub Pages:
 
 - Privacy Policy: https://taipham1803.github.io/peakcast-legal/privacy.html (Tiếng Việt: privacy-vi.html)
 - Terms of Use: https://taipham1803.github.io/peakcast-legal/terms.html (Tiếng Việt: terms-vi.html)
